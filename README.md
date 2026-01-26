@@ -1,2 +1,51 @@
 # us-housing-data-analysis
 Empirical analysis of US housing prices using  R (Kaggle Dataset)
+# US Housing Market – Data Analysis in R
+
+## Project Overview
+Empirical analysis of housing prices in the US using Kaggle data.
+
+Tools: R (tidyverse)  
+Methods: Descriptive statistics, visualization, linear regression  
+Key insight: Housing prices are highly heterogeneous and cannot be explained by size, crime rate, or school quality alone.
+
+
+## Data
+Source: Kaggle – USA Housing Dataset (ArnavGupta)  
+https://www.kaggle.com/datasets/arnavgupta1205/usa-housing-dataset
+
+Main variables:
+- Price (dependent variable)
+- SquareFeet
+- Bedrooms, Bathrooms
+- YearBuilt
+- CrimeRate
+- SchoolRating
+- ZipCode
+
+
+## Methodology
+- Data import and inspection using R  
+- Descriptive statistics  
+- Scatterplot visualizations  
+- Simple and multiple linear regression models  
+
+
+## Results
+- Housing prices range from 112k to 999k USD  
+- No statistically significant relationship between prices and:
+  - property size
+  - crime rate
+  - school quality  
+- Multivariate regression explains almost none of the price variation  
+- Strong omitted variable bias identified  
+
+
+## Files
+- `housing_analysis.R` → R script  
+- `US_Housing_Analysis_Report.pdf` → Full academic-style report  
+
+
+## Key Takeaway
+This project demonstrates the limits of linear regression when key economic drivers
+are missing from the dataset.
