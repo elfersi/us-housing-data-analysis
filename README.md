@@ -39,7 +39,7 @@ Main variables:
   - school quality  
 - Multivariate regression explains almost none of the price variation  
 - Strong omitted variable bias identified  
-
+-Household income directly determines purchasing power and willingness to pay, precise location influences access to city centers and amenities, and mortgage availability shapes demand through borrowing capacity. Including these variables would better explain housing price variation beyond basic property characteristics.
 
 ## Files
 - `housing_analysis.R` → R script  
