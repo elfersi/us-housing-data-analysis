@@ -25,10 +25,13 @@ Main variables:
 
 
 ## Methodology
-- Data import and inspection using R  
-- Descriptive statistics  
-- Scatterplot visualizations  
-- Simple and multiple linear regression models  
+Workflow 
+- Data import and inspection
+- Exploratory Data Analysis (EDA)
+- Data visualization
+- Simple Linear Regression
+- Multiple Linear Regression
+- Interpretation of statistical results 
 
 
 ## Results
@@ -38,7 +41,7 @@ Main variables:
   - crime rate
   - school quality  
 - Multivariate regression explains almost none of the price variation  
-- Strong omitted variable bias identified  
+- The analysis suggests that important explanatory variables are missing from the dataset (e.g., household income, precise location, and mortgage conditions), limiting the explanatory power of the regression models.  
 -Household income directly determines purchasing power and willingness to pay, precise location influences access to city centers and amenities, and mortgage availability shapes demand through borrowing capacity. Including these variables would better explain housing price variation beyond basic property characteristics.
 
 ## Files
