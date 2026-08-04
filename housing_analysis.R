@@ -1,11 +1,16 @@
+###########################################################
+# Project : US Housing Market - Data Analysis in R
+# Author : Aya El Fersi
+# Language : R
+# Purpose : Exploratory data analysis and linear regression
+# Dataset : USA Housing Dataset (Kaggle - ArnavGupta)
+###########################################################
+
 # Load  the tidyverse package
 library(tidyverse)
 
-setwd("C:/Users/elfer/Downloads/M1 BDEEM/Data Analysis and Softwares/Unit6_housing_project/Data")
-list.files()
-
 # Import the dataset
-housing=read_csv("usa_housing_kaggle.csv")
+housing <- read_csv("usa_housing_kaggle.csv")
 
 # Dataset structure
 glimpse(housing)
@@ -14,7 +19,7 @@ glimpse(housing)
 summary(housing)
 
 # Key variables enabling answers to the research question
-housing_key=housing %>%
+housing_key <- housing %>%
   select(Price, Bedrooms, Bathrooms, SquareFeet, YearBuilt, GarageSpaces, LotSize, CrimeRate, SchoolRating)
 
 # Descriptive statistics
@@ -112,21 +117,21 @@ ggplot(housing_key, aes(x=SchoolRating, y=Price))+
   theme_minimal()
 
 # Simple Regression 1: housing price and size
-reg_size=lm(Price ~ SquareFeet, data = housing_key)
+reg_size <- lm(Price ~ SquareFeet, data = housing_key)
 
 summary(reg_size)
 
 # Simple Regression 2: housing price and crime rate
-reg_crimerate=lm(Price ~ CrimeRate, data=housing_key)
+reg_crimerate <- lm(Price ~ CrimeRate, data=housing_key)
 
 summary(reg_crimerate)
 
 # Simple Regression 3: housing price and School Rating
-reg_schoolrating=lm(Price ~ SchoolRating, data=housing_key)
+reg_schoolrating <- lm(Price ~ SchoolRating, data=housing_key)
 
 summary(reg_schoolrating)
 
 # Multiple Regression
-reg_full=lm(Price ~ SquareFeet+Bedrooms+Bathrooms+CrimeRate+SchoolRating, data = housing_key)
+reg_full <- lm(Price ~ SquareFeet+Bedrooms+Bathrooms+CrimeRate+SchoolRating, data = housing_key)
 
 summary(reg_full)
