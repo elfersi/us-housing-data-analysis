@@ -56,7 +56,7 @@ are missing from the dataset.
 # Skills Demonstrated 
 
 - Data Import
-- Data cleaning
+- Data Cleaning
 - Exploratory Data Analysis
 - Data visualization
 - Linear Regression
