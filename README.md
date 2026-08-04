@@ -62,5 +62,5 @@ are missing from the dataset.
 - Linear Regression
 - Statistical Interpretation
 - R Programming
-- Tydiverse
+- tydiverse
 - ggplot2
