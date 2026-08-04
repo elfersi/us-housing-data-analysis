@@ -52,3 +52,15 @@ Workflow
 ## Key Takeaway
 This project demonstrates the limits of linear regression when key economic drivers
 are missing from the dataset.
+
+# Skills Demonstrated 
+
+- Data Import
+- Data cleaning
+- Exploratory Data Analysis
+- Data visualization
+- Linear Regression
+- Statistical Interpretation
+- R Programming
+- Tydiverse
+- ggplot2
