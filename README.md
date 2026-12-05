@@ -3,6 +3,8 @@ Empirical analysis of US housing prices using  R (Kaggle Dataset)
 # US Housing Market – Data Analysis in R
 
 ## Project Overview
+**Context:** Data Analysis and Software course, M1 BDEEM, December 2025 – January 2026 · Individual academic project
+
 Empirical analysis of housing prices in the US using Kaggle data.
 
 Tools: R (tidyverse)  
@@ -27,6 +29,7 @@ Main variables:
 ## Methodology
 Workflow 
 - Data import and inspection
+- Missing values check on key variables
 - Exploratory Data Analysis (EDA)
 - Data visualization
 - Simple Linear Regression
@@ -40,7 +43,7 @@ Workflow
   - property size
   - crime rate
   - school quality  
-- Multivariate regression explains almost none of the price variation  
+- Multivariate regression explains almost none of the price variation (R² = 0.0043, p = 0.937)
 - The analysis suggests that important explanatory variables are missing from the dataset (e.g., household income, precise location, and mortgage conditions), limiting the explanatory power of the regression models.  
 -Household income directly determines purchasing power and willingness to pay, precise location influences access to city centers and amenities, and mortgage availability shapes demand through borrowing capacity. Including these variables would better explain housing price variation beyond basic property characteristics.
 
@@ -62,5 +65,5 @@ are missing from the dataset.
 - Linear Regression
 - Statistical Interpretation
 - R Programming
-- tydiverse
+- tidyverse
 - ggplot2
